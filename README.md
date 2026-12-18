@@ -41,9 +41,6 @@ flowchart LR
 gate-expectations/
   pom.xml, mvnw, mvnw.cmd
   start.bat                              Windows double-click starter (builds if needed, serves on port 8098, opens the browser)
-  scripts/run.sh, scripts/run.ps1        build jar if missing, then serve
-  docs/                                  PROGRESS, DECISIONS, PROJECT_CONTRACT, DESIGN_BRIEF,
-                                         COPY_GLOSSARY, QA-CHECKLIST, IMPROVEMENT_LOG, hand-cases
   src/main/java/com/gateexpectations/
     cli/        Main, HTTP selfcheck, output formatting
     layout/     Airport, halls, piers, gates and walking distances
@@ -67,7 +64,6 @@ gate-expectations/
       day.js    Day player, map tokens, gate board and live counters
     vendor/     gsap.min.js, ScrollTrigger.min.js, lenis.min.js, LICENSES.txt
     fonts/      Bowlby One + DM Mono woff2, LICENSES.txt
-  src/test/                                absent by design (no test framework; selfchecks live in src/main/java/cli)
 ```
 
 ## Prerequisites
