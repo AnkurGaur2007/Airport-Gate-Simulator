@@ -1,0 +1,25 @@
+Vendored browser libraries for Gate Expectations (self-hosted, no CDN, no runtime external requests).
+
+1. GSAP core (public/vendor/gsap.min.js)
+   Package: gsap 3.15.1 (npm, dist/gsap.min.js)
+   License: GSAP Standard "No Charge" License (https://gsap.com/standard-license/)
+   Copyright: GreenSock, Inc. Used under the free standard license.
+
+2. GSAP ScrollTrigger (public/vendor/ScrollTrigger.min.js)
+   Package: gsap 3.15.1 (npm, dist/ScrollTrigger.min.js)
+   License: GSAP Standard "No Charge" License (https://gsap.com/standard-license/)
+   Copyright: GreenSock, Inc. Used under the free standard license.
+
+3. Lenis (public/vendor/lenis.min.js)
+   Package: lenis 1.3.31 (npm, dist/lenis.min.js)
+   License: MIT License
+   Copyright (c) 2024 Darkroom Engineering / Lenis contributors.
+   Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+   and associated documentation files (the "Software"), to deal in the Software without
+   restriction, including without limitation the rights to use, copy, modify, merge, publish,
+   distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the
+   Software is furnished to do so, subject to the following conditions: The above copyright
+   notice and this permission notice shall be included in all copies or substantial portions of
+   the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT.
